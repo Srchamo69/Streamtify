@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Streamtify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="intro">
+    <h1 id="intro-text">¿Listo para el Gaming?</h1>
+  </div>
+
+  <div class="menu hidden">
+    <h2>Bienvenido a Streamtify</h2>
+    <div class="options">
+      <button>🎬 Exportar tu video</button>
+      <button>📱 Crear video corto</button>
+      <button>⚙️ Optimizar contenido</button>
+      <button>💡 Consejos de IA</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
